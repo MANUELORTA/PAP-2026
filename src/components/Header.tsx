@@ -1,10 +1,14 @@
 import { formatDate } from '../utils/format';
 
-export default function Header() {
+interface HeaderProps {
+  title: string;
+}
+
+export default function Header({ title }: HeaderProps) {
   return (
     <header className="header">
       <div>
-        <h1>Cuadro de mando PAP-2026</h1>
+        <h1>{title}</h1>
         <div className="rule" />
         <p className="date">Fecha de consulta: {formatDate(new Date())}</p>
       </div>
